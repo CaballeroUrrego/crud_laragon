@@ -3,7 +3,7 @@ $host = "127.0.0.1";   // o localhost
 $user = "root";
 $pass = "";            // contraseña VACÍA
 $db   = "crud_php";
-$port = 3307;          // 🔥 CLAVE
+$port = 3307;          //  CLAVE
 
 $conexion = new mysqli($host, $user, $pass, $db, $port);
 
